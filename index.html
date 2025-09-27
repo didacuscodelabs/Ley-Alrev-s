@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ley al Revés - Simple</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .big-idea {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            border: 3px solid #ffd700;
+        }
+        .diagram {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 30px 0;
+            background: rgba(0,0,0,0.1);
+            padding: 20px;
+            border-radius: 15px;
+        }
+        .wrong-way, .right-way {
+            width: 45%;
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .wrong-way {
+            background: rgba(255,0,0,0.2);
+            border: 2px solid #ff6b6b;
+        }
+        .right-way {
+            background: rgba(0,255,0,0.2);
+            border: 2px solid #51cf66;
+        }
+        .arrow {
+            font-size: 3em;
+            color: #ffd700;
+        }
+        .mechanism {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .step {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #4ecdc4;
+        }
+        .step-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+        .keywords {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        .keyword {
+            background: linear-gradient(45deg, #ff9a9e, #fecfef);
+            color: #333;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .formula {
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            color: #333;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(255,215,0,0.3);
+        }
+        @media (max-width: 768px) {
+            .diagram {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .wrong-way, .right-way {
+                width: 100%;
+            }
+            .arrow {
+                transform: rotate(90deg);
+                font-size: 2em;
+            }
+            .steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔄 LA LEY AL REVÉS</h1>
+        
+        <div class="big-idea">
+            <strong>LA GRAN IDEA:</strong><br>
+            Cuando dejas de FORZAR, TODO LLEGA SOLO
+        </div>
+
+        <div class="diagram">
+            <div class="wrong-way">
+                <h3>❌ FORMA DIFÍCIL</h3>
+                <div style="font-size: 1.2em; margin: 10px 0;">
+                    • EMPUJAR<br>
+                    • LUCHAR<br>
+                    • PREOCUPARSE<br>
+                    • CONTROLAR TODO
+                </div>
+                <div style="color: #ff6b6b; font-weight: bold;">= MÁS RESISTENCIA</div>
+            </div>
+            
+            <div class="arrow">➡️</div>
+            
+            <div class="right-way">
+                <h3>✅ FORMA FÁCIL</h3>
+                <div style="font-size: 1.2em; margin: 10px 0;">
+                    • RELAJARSE<br>
+                    • CONFIAR<br>
+                    • SENTIR PAZ<br>
+                    • SOLTAR CONTROL
+                </div>
+                <div style="color: #51cf66; font-weight: bold;">= TODO FLUYE</div>
+            </div>
+        </div>
+
+        <div class="mechanism">
+            <h2 style="text-align: center; color: #ffd700;">🧠 MECANISMO SUBCONSCIENTE</h2>
+            <div style="font-size: 1.3em; text-align: center; line-height: 1.6;">
+                Tu SUBCONSCIENTE es como un <strong>GENIO MÁGICO</strong><br>
+                No entiende palabras → Solo entiende <strong>SENTIMIENTOS</strong><br>
+                Si sientes MIEDO/ANSIEDAD → Te da MÁS de eso<br>
+                Si sientes PAZ/CONFIANZA → Te da lo que QUIERES
+            </div>
+        </div>
+
+        <div class="formula">
+            FÓRMULA MÁGICA: IMAGINA + SIENTE + OLVIDA = ¡LLEGA!
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>🎬 IMAGINA</h3>
+                <p>Ve tu deseo como si YA fuera real. Como una película en tu mente.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>💚 SIENTE</h3>
+                <p>Siente la FELICIDAD de ya tenerlo. Que tu corazón se emocione.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>🎈 OLVIDA</h3>
+                <p>Suéltalo como un globo al viento. Confía que ya está en camino.</p>
+            </div>
+        </div>
+
+        <div class="keywords">
+            <div class="keyword">SOLTAR</div>
+            <div class="keyword">CONFIAR</div>
+            <div class="keyword">SENTIR PAZ</div>
+            <div class="keyword">NO CONTROLAR</div>
+            <div class="keyword">FE SILENCIOSA</div>
+            <div class="keyword">RELAJARSE</div>
+            <div class="keyword">DEJAR FLUIR</div>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 15px; text-align: center; margin-top: 30px;">
+            <h2 style="color: #ffd700;">🌱 ANALOGÍA SIMPLE</h2>
+            <div style="font-size: 1.4em; line-height: 1.8;">
+                Es como plantar una <strong>SEMILLA</strong>:<br>
+                1. La plantas (imaginas)<br>
+                2. La riegas con amor (sientes)<br>
+                3. La dejas crecer sola (olvidas/confías)<br><br>
+                Si cada 5 minutos la desenterrara para ver si creció...<br>
+                <strong style="color: #ff6b6b;">¡LA MATARÍAS!</strong>
+            </div>
+        </div>
+
+        <div style="background: linear-gradient(45deg, #4ecdc4, #44a08d); padding: 20px; border-radius: 15px; text-align: center; margin-top: 30px; color: white; font-size: 1.3em;">
+            <strong>RESUMEN ULTRA-SIMPLE:</strong><br>
+            Deja de PERSEGUIR → Empieza a ATRAER<br>
+            Deja de EMPUJAR → Empieza a RECIBIR<br>
+            Deja de TEMER → Empieza a CONFIAR
+        </div>
+    </div>
+</body>
+</html>
